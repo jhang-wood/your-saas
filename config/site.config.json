@@ -1,0 +1,116 @@
+{
+  "site": {
+    "name": "Your SaaS",
+    "logo": "/logo.svg",
+    "description": "Build and scale your SaaS business with our powerful platform"
+  },
+  "theme": {
+    "primaryColor": "#6366f1",
+    "darkMode": true
+  },
+  "hero": {
+    "title": "Build Your SaaS in Minutes",
+    "subtitle": "Professional SaaS template with everything you need to launch your product quickly",
+    "ctaText": "Get Started",
+    "ctaLink": "#pricing",
+    "secondaryCtaText": "View Demo",
+    "secondaryCtaLink": "#demo"
+  },
+  "features": [
+    {
+      "title": "Lightning Fast",
+      "description": "Built with Next.js 14 and optimized for performance",
+      "icon": "Zap"
+    },
+    {
+      "title": "Fully Customizable",
+      "description": "Easy to customize with JSON configuration",
+      "icon": "Settings"
+    },
+    {
+      "title": "Ready to Scale",
+      "description": "Production-ready architecture that grows with your business",
+      "icon": "TrendingUp"
+    },
+    {
+      "title": "Modern Stack",
+      "description": "TypeScript, Tailwind CSS, and shadcn/ui components",
+      "icon": "Code"
+    }
+  ],
+  "pricing": [
+    {
+      "name": "Basic",
+      "price": "$19",
+      "period": "/month",
+      "description": "Perfect for startups and small teams",
+      "features": [
+        "Up to 10 users",
+        "Basic features",
+        "Email support",
+        "1 GB storage"
+      ],
+      "highlighted": false,
+      "ctaText": "Start Free Trial"
+    },
+    {
+      "name": "Pro",
+      "price": "$49",
+      "period": "/month",
+      "description": "For growing businesses with advanced needs",
+      "features": [
+        "Unlimited users",
+        "Advanced features",
+        "Priority support",
+        "10 GB storage",
+        "Custom integrations"
+      ],
+      "highlighted": true,
+      "ctaText": "Start Free Trial"
+    },
+    {
+      "name": "Enterprise",
+      "price": "$99",
+      "period": "/month",
+      "description": "For large organizations with custom requirements",
+      "features": [
+        "Unlimited everything",
+        "Enterprise features",
+        "Dedicated support",
+        "Unlimited storage",
+        "Custom development",
+        "SLA guarantee"
+      ],
+      "highlighted": false,
+      "ctaText": "Contact Sales"
+    }
+  ],
+  "footer": {
+    "copyright": "© 2025 Your SaaS. All rights reserved.",
+    "links": [
+      {
+        "title": "Product",
+        "items": [
+          { "label": "Features", "href": "#features" },
+          { "label": "Pricing", "href": "#pricing" },
+          { "label": "Documentation", "href": "/docs" }
+        ]
+      },
+      {
+        "title": "Company",
+        "items": [
+          { "label": "About", "href": "/about" },
+          { "label": "Blog", "href": "/blog" },
+          { "label": "Careers", "href": "/careers" }
+        ]
+      },
+      {
+        "title": "Legal",
+        "items": [
+          { "label": "Privacy", "href": "/privacy" },
+          { "label": "Terms", "href": "/terms" }
+        ]
+      }
+    ]
+  }
+}
